@@ -2,7 +2,7 @@
   "competencia": "Brasileirao Serie A",
   "rodada": 37,
   "rodadaTotal": 38,
-  "actualizadoEn": "2026-11-28T23:15:53.342Z",
+  "actualizadoEn": "2026-11-29T05:13:22.621Z",
   "fuente": "ge.globo.com (via campeonato-brasileiro-api)",
   "equipos": [
     {
@@ -115,20 +115,20 @@
       "equipo": "Bahia",
       "sigla": "BAH",
       "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg",
-      "puntos": 54,
-      "jugados": 36,
-      "ganados": 14,
+      "puntos": 57,
+      "jugados": 37,
+      "ganados": 15,
       "empatados": 12,
       "perdidos": 10,
-      "golesFavor": 50,
-      "golesContra": 46,
-      "diferencia": 4,
+      "golesFavor": 52,
+      "golesContra": 47,
+      "diferencia": 5,
       "forma": [
-        "D",
         "W",
         "L",
         "D",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
@@ -284,19 +284,19 @@
       "sigla": "BOT",
       "escudo": "https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg",
       "puntos": 43,
-      "jugados": 36,
+      "jugados": 37,
       "ganados": 11,
       "empatados": 10,
-      "perdidos": 15,
-      "golesFavor": 47,
-      "golesContra": 58,
-      "diferencia": -11,
+      "perdidos": 16,
+      "golesFavor": 48,
+      "golesContra": 60,
+      "diferencia": -12,
       "forma": [
-        "L",
         "L",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
