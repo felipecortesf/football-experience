@@ -2,7 +2,7 @@
   "competencia": "Brasileirao Serie A",
   "rodada": 37,
   "rodadaTotal": 38,
-  "actualizadoEn": "2026-11-29T22:00:20.884Z",
+  "actualizadoEn": "2026-11-30T03:53:38.476Z",
   "fuente": "ge.globo.com (via campeonato-brasileiro-api)",
   "equipos": [
     {
@@ -100,8 +100,8 @@
       "empatados": 9,
       "perdidos": 12,
       "golesFavor": 56,
-      "golesContra": 49,
-      "diferencia": 7,
+      "golesContra": 50,
+      "diferencia": 6,
       "forma": [
         "L",
         "L",
@@ -158,19 +158,19 @@
       "sigla": "CAM",
       "escudo": "https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg",
       "puntos": 52,
-      "jugados": 36,
+      "jugados": 37,
       "ganados": 14,
       "empatados": 10,
-      "perdidos": 12,
+      "perdidos": 13,
       "golesFavor": 45,
-      "golesContra": 41,
-      "diferencia": 4,
+      "golesContra": 43,
+      "diferencia": 2,
       "forma": [
         "L",
         "L",
-        "L",
         "D",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -196,6 +196,27 @@
     },
     {
       "posicion": 10,
+      "equipo": "Vasco",
+      "sigla": "VAS",
+      "escudo": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg",
+      "puntos": 50,
+      "jugados": 37,
+      "ganados": 14,
+      "empatados": 8,
+      "perdidos": 15,
+      "golesFavor": 49,
+      "golesContra": 52,
+      "diferencia": -3,
+      "forma": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "posicion": 11,
       "equipo": "São Paulo",
       "sigla": "SAO",
       "escudo": "https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg",
@@ -213,27 +234,6 @@
         "L",
         "D",
         "W"
-      ]
-    },
-    {
-      "posicion": 11,
-      "equipo": "Vasco",
-      "sigla": "VAS",
-      "escudo": "https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg",
-      "puntos": 47,
-      "jugados": 36,
-      "ganados": 13,
-      "empatados": 8,
-      "perdidos": 15,
-      "golesFavor": 47,
-      "golesContra": 52,
-      "diferencia": -5,
-      "forma": [
-        "W",
-        "L",
-        "W",
-        "W",
-        "L"
       ]
     },
     {
@@ -289,8 +289,8 @@
       "empatados": 11,
       "perdidos": 15,
       "golesFavor": 44,
-      "golesContra": 43,
-      "diferencia": 1,
+      "golesContra": 44,
+      "diferencia": 0,
       "forma": [
         "W",
         "D",
@@ -309,9 +309,9 @@
       "ganados": 11,
       "empatados": 11,
       "perdidos": 15,
-      "golesFavor": 41,
+      "golesFavor": 42,
       "golesContra": 49,
-      "diferencia": -8,
+      "diferencia": -7,
       "forma": [
         "L",
         "W",
@@ -372,9 +372,9 @@
       "ganados": 10,
       "empatados": 11,
       "perdidos": 16,
-      "golesFavor": 40,
+      "golesFavor": 41,
       "golesContra": 50,
-      "diferencia": -10,
+      "diferencia": -9,
       "forma": [
         "W",
         "L",
